@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="אודות האתר השלב הבא" />
+    <meta name="keywords" content="אודות, השלב הבא, HIT" />
+    <meta name="author" content="נופר דגה ועמית קלאי" />
+    <title>טופס אינטראקטיבי - השלב הבא</title>
+    <link href="styles/reset.css" rel="stylesheet">
+    <link href="styles/myStyle.css" rel="stylesheet">
+</head>
+<body>
+<div id="container">
+    <main class="formPage">
+        <h1>בנו את המסלול שלכם</h1>
+        <p>מלאו שם, בחרו כיוון וסמנו מה חשוב לכם בדרך. הבחירות שלכם ישפיעו על התמונות בטופס.</p>
+
+        <form>
+            <label for="userName" class="mainLabel">שם מלא</label>
+            <input type="text" id="userName" onkeyup="checkFormGame()" placeholder="הקלידו שם מלא">
+
+            <h2>מה הכיוון שמעניין אתכם?</h2>
+            <p class="smallText">בחירת כפתור רדיו תציג את התמונה המתאימה בלבד.</p>
+
+            <div class="optionsBox">
+                <label><input type="radio" name="path" onclick="showPathImage()"> לימודים</label>
+                <label><input type="radio" name="path" onclick="showPathImage()"> טיול בעולם</label>
+                <label><input type="radio" name="path" onclick="showPathImage()"> עבודה בחו״ל</label>
+            </div>
+
+            <section class="imagesSection">
+                <h3>תמונת המסלול שבחרתם</h3>
+                <div id="pathImagesArea">
+                    <img id="studyImg" class="pathImage" src="images/study.jpg" alt="לימודים">
+                    <img id="travelImg" class="pathImage" src="images/travel.jpg" alt="טיול בעולם">
+                    <img id="abroadImg" class="pathImage" src="images/abroad.jpg" alt="עבודה בחול">
+                </div>
+            </section>
+
+            <h2>מה חשוב לכם בדרך?</h2>
+            <p class="smallText">תמונות ההעדפות מוצגות מראש בחצי שקיפות. סימון צ׳קבוקס ידגיש את התמונה המתאימה.</p>
+
+            <div class="optionsBox">
+                <label><input type="checkbox" id="money" onclick="markPreferenceImages()"> להרוויח כסף</label>
+                <label><input type="checkbox" id="experience" onclick="markPreferenceImages()"> לצבור ניסיון</label>
+                <label><input type="checkbox" id="culture" onclick="markPreferenceImages()"> להכיר תרבויות</label>
+            </div>
+
+            <section class="imagesSection">
+                <h3>העדפות שחשובות לכם</h3>
+                <div id="preferenceImagesArea">
+                    <div class="imageCard">
+                        <img id="moneyImg" class="preferenceImage" src="images/money.png" alt="כסף">
+                        <span>כסף</span>
+                    </div>
+                    <div class="imageCard">
+                        <img id="experienceImg" class="preferenceImage" src="images/experience.png" alt="ניסיון">
+                        <span>ניסיון</span>
+                    </div>
+                    <div class="imageCard">
+                        <img id="cultureImg" class="preferenceImage" src="images/culture.png" alt="תרבויות">
+                        <span>תרבויות</span>
+                    </div>
+                </div>
+            </section>
+
+            <input type="button" id="okButton" value="קבלו סיכום" onclick="showResult()" disabled>
+        </form>
+
+        <div id="resultBox"></div>
+    </main>
+</div>
+<script src="jScripts/JavaScript.js"></script>
+</body>
+</html>

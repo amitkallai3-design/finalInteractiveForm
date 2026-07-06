@@ -1,0 +1,163 @@
+body {
+    direction: rtl;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #F8FAF8, #E8F3EF);
+    color: #2D3748;
+}
+
+.formPage {
+    width: 80%;
+    max-width: 1050px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(47, 93, 80, 0.15);
+}
+
+.formPage h1 {
+    color: #2F5D50;
+    font-size: 46px;
+    margin-bottom: 15px;
+}
+
+.formPage h2 {
+    color: #2F5D50;
+    margin-top: 35px;
+    font-size: 28px;
+}
+
+.formPage h3 {
+    color: #2F5D50;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.formPage p,
+.formPage label {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.mainLabel {
+    display: block;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+.smallText {
+    font-size: 17px;
+    color: #5E6E68;
+}
+
+.formPage input[type=text] {
+    width: 300px;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 1px solid #B8CCC4;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.optionsBox {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.optionsBox label {
+    background-color: #F1F7F5;
+    border: 1px solid #CFE1DA;
+    border-radius: 18px;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+.imagesSection {
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 24px;
+    background-color: #F8FAF8;
+}
+
+#pathImagesArea,
+#preferenceImagesArea {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.pathImage,
+.preferenceImage {
+    width: 260px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+/* לפי ההנחיות: תמונות הרדיו מוסתרות לפני בחירה */
+.pathImage {
+    display: none;
+}
+
+/* לפי ההנחיות: תמונות הצ׳קבוקס מופיעות מראש בחצי שקיפות */
+.preferenceImage {
+    display: block;
+    opacity: 0.5;
+    border: 4px solid transparent;
+}
+
+.preferenceImage.activePreference {
+    opacity: 1;
+    border: 4px solid #2F5D50;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(47, 93, 80, 0.45);
+}
+
+.imageCard {
+    text-align: center;
+    font-size: 18px;
+    color: #2F5D50;
+    font-weight: bold;
+}
+
+.imageCard span {
+    display: block;
+    margin-top: 10px;
+}
+
+#okButton {
+    margin-top: 30px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    background-color: #5F8D7E;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    opacity: 0.5;
+    cursor: not-allowed;
+    transition: 0.3s;
+}
+
+#okButton.enabledButton {
+    opacity: 1;
+    cursor: pointer;
+}
+
+#resultBox {
+    display: none;
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #DDEBE5;
+    border-radius: 20px;
+    font-size: 22px;
+    line-height: 1.7;
+    color: #2F5D50;
+}
